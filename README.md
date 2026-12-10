@@ -1,2 +1,10 @@
 # Library-Management-System
-project of  a library management system developed in Python
+Project of  a library management system developed in Python
+
+Purpose
+
+Instructions for installation and execution
+
+Example usage
+
+List of key features and files
