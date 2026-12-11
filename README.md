@@ -55,3 +55,67 @@ Example 7: Listing Members
 Example 8: Exiting the Application
 
 List of key features and files
+
+Key Features
+
+1.- Book management: 
+
+- Add new book using their ISBN (International Standard Book Number)
+- Prevent duplications
+- Display all registerd books
+- Check availability
+
+2.- Member management:
+
+- Register new library members
+- Assign an identification number to each member
+- Display the registered members
+
+3.- Borrowing management:
+
+- Allow registered members to borrow available books
+- Generate a unique loan ID for each transaction
+- Limit borrowing to a maximum of three active loans per member
+- Prevent borrowing books that are already unavailable
+
+4.- Book returns:
+
+- Register book returns
+- Update book availability
+- Record the return date
+- Calculate the number of days a book was borrowed
+
+5.- Book search:
+
+- Search for books using their ISBN, title, or author
+
+6.- Data persistence:
+
+- Save books, members, and loans in a JSON file
+- Load previously saved information when the application starts
+  
+7.- Error Handling:
+
+- Validate user input
+- Handle duplicate registrations and invalid operations
+- Manage missing or corrupted data files
+- Handle interruptions using exception handling
+
+Project Files
+
+main.py: contains the main application loop, interactive menu, user input, and program execution.
+
+library.py: contains the library class, which manages books, members, loans, searches, and data persistence.
+
+book.py: Defines the book class and its attributes and methods for managing book information and availability
+
+member.py: Defines the member class and manages member information and active loans
+
+loan.py: Defines the loan class and manages borrowing transactions, return, date, and loan durations
+
+library_data.json: Stores application data in a JSON format, this file is generated automatically when data is saved.
+
+The project follows a modular programming approach, separating the responsibilities of each class and file. This makes the application easier to maintain, understand, test, and extend.
+
+
+
