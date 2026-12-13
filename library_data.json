@@ -1,0 +1,86 @@
+{
+    "books": [
+        {
+            "isbn": "9780441172719",
+            "title": "Dune",
+            "author": "Frank Herbert",
+            "available": true
+        },
+        {
+            "isbn": "9780345339737",
+            "title": "The Return of the King",
+            "author": "J.R.R. Tolkien",
+            "available": true
+        },
+        {
+            "isbn": "9780345339713",
+            "title": "The Two Towers",
+            "author": "J.R.R. Tolkien",
+            "available": true
+        },
+        {
+            "isbn": "9780345339706",
+            "title": "The Fellowship of the Ring",
+            "author": "J.R.R. Tolkien",
+            "available": true
+        },
+        {
+            "isbn": "9781408855652",
+            "title": "Harry Potter and the Philosopher's Stone",
+            "author": "J.K. Rowling",
+            "available": true
+        },
+        {
+            "isbn": "9781408855676",
+            "title": "Harry Potter and the Prisoner of Azkaban",
+            "author": "J.K. Rowling",
+            "available": true
+        },
+        {
+            "isbn": "9781408855713",
+            "title": "Harry Potter and the Deathly Hallows",
+            "author": "J.K. Rowling",
+            "available": true
+        }
+    ],
+    "members": [
+        {
+            "member_id": 101,
+            "name": "Juanito",
+            "active_loans": []
+        },
+        {
+            "member_id": 102,
+            "name": "Benito",
+            "active_loans": []
+        },
+        {
+            "member_id": 103,
+            "name": "Antonio",
+            "active_loans": []
+        }
+    ],
+    "loans": [
+        {
+            "loan_id": 1,
+            "isbn": "9780441172719",
+            "member_id": 103,
+            "loan_date": "2026-12-13",
+            "return_date": "2026-12-13"
+        },
+        {
+            "loan_id": 2,
+            "isbn": "9780345339737",
+            "member_id": 103,
+            "loan_date": "2026-12-13",
+            "return_date": "2026-12-13"
+        },
+        {
+            "loan_id": 3,
+            "isbn": "9780345339713",
+            "member_id": 103,
+            "loan_date": "2026-12-13",
+            "return_date": "2026-12-13"
+        }
+    ]
+}
