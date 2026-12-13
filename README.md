@@ -40,24 +40,51 @@ This JSON file will store:
 Example usage
 
 Example 1: Adding a Book
+
 Select option 1 and follow the instructions that appear in the terminal, as shown below. First, enter the book's ISBN (International Standard Book Number), title, and author.
 
 <img width="258" height="285" alt="imagen" src="https://github.com/user-attachments/assets/d0916eb7-e5fd-410b-95c8-60d185f1d32a" /> <img width="250" height="287" alt="imagen" src="https://github.com/user-attachments/assets/bf6509fd-e469-4dec-865d-77bc0e1c58b4" /> <img width="389" height="284" alt="imagen" src="https://github.com/user-attachments/assets/4b1d3849-5a1a-401f-8c3a-0f085c793957" />
 
-
 Example 2: Registering a Member
+
+Select option 2 and enter the member's name, which can be either just the first name or the full name. The member must also be given an ID.
 
 Example 3: Borrowing a Book
 
-Example 4: Returning a Book
+Borrowing a book In this case, select option 3 and follow the instructions in the terminal. A limit of 3 books per member has been set; if a member tries to borrow a 4th book, a message will appear in the terminal.
 
-Example 5: Searching Books
+Example 4: Returning a Book with an incorrect ID
 
-Example 6: Listing Books
+In this case, we select option 4, but suppose the user makes a mistake and types a different ID. The program will indicate that there is no loan for that book under that ID, so the correct ID must be entered.
 
-Example 7: Listing Members
+<img width="672" height="125" alt="imagen" src="https://github.com/user-attachments/assets/be72951a-8b2d-4076-904c-6908d2dd19b5" />
 
-Example 8: Exiting the Application
+Example 5: Returning a Book with a correct ID
+
+Once the correct details for the return are entered, a message will be displayed confirming that it has been completed, along with the number of days the book was on loan.
+
+<img width="684" height="171" alt="imagen" src="https://github.com/user-attachments/assets/3472d356-181f-4fe9-9df6-4dd1f72a776f" />
+
+Example 6: Searching Books
+
+select option 5. A book can be searched for by its ISBN, title, or author. In this example, we can see that the book Dune is currently on loan.
+
+- First, try inserting "Dune" in the terminal; the ISBN, author and status will appear.
+- Second, try inserting "J.K. Rowling" int the terminal; the ISBN, author and status will apper.
+
+Example 7: Listing books 
+
+Here, we just want to check which books we have, so we select option 6, which displays the complete information: ISBN, title, author, and status
+
+Example 8: Listing members
+
+Members To check which members we have, select option 7, and a list of them will be displayed.
+
+Example 9: Listing loans 
+
+To check which loans exist, select option 7, and a list of them will be displayed.
+
+<img width="800" height="133" alt="imagen" src="https://github.com/user-attachments/assets/9e8b9657-5cc4-4804-a597-dee2c8ac9837" />
 
 List of key features and files
 
