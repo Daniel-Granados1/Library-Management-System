@@ -42,8 +42,9 @@ Example usage
 Example 1: Adding a Book
 
 Select option 1 and follow the instructions that appear in the terminal, as shown below. First, enter the book's ISBN (International Standard Book Number), title, and author.
+<img width="250" height="277" alt="Captura de pantalla 2026-12-13 200038" src="https://github.com/user-attachments/assets/fc91635a-ce25-49db-b93c-098d760f0a03" /> <img width="262" height="300" alt="Captura de pantalla 2026-12-13 200104" src="https://github.com/user-attachments/assets/d665c4ad-0864-4633-8e82-f1d799f70ee7" /> <img width="470" height="343" alt="Captura de pantalla 2026-12-13 200303" src="https://github.com/user-attachments/assets/d0d6a8bd-3ddd-4545-9017-f8791eafba1e" />
 
-<img width="258" height="285" alt="imagen" src="https://github.com/user-attachments/assets/d0916eb7-e5fd-410b-95c8-60d185f1d32a" /> <img width="250" height="287" alt="imagen" src="https://github.com/user-attachments/assets/bf6509fd-e469-4dec-865d-77bc0e1c58b4" /> <img width="389" height="284" alt="imagen" src="https://github.com/user-attachments/assets/4b1d3849-5a1a-401f-8c3a-0f085c793957" />
+
 
 Example 2: Registering a Member
 
@@ -57,7 +58,7 @@ Example 4: Returning a Book with an incorrect ID
 
 In this case, we select option 4, but suppose the user makes a mistake and types a different ID. The program will indicate that there is no loan for that book under that ID, so the correct ID must be entered.
 
-<img width="672" height="125" alt="imagen" src="https://github.com/user-attachments/assets/be72951a-8b2d-4076-904c-6908d2dd19b5" />
+<img width="684" height="171" alt="imagen" src="https://github.com/user-attachments/assets/29897696-58fd-442a-9422-c409224f436d" />
 
 Example 5: Returning a Book with a correct ID
 
