@@ -18,6 +18,7 @@ Installation:
 
 3.- Verify that all five Python files (.py) are located in the same directory
 
+4.- Download or copy the JSON file; this file has the information about the examples.
 Execution: 
 
 1.- Open the integrated terminal in Visual Studio Code
@@ -35,10 +36,14 @@ This JSON file will store:
 - Registered books and their availability status
 - Registered library members
 - Borrowing transactions and their dates
-  
+
 Example usage
 
 Example 1: Adding a Book
+Select option 1 and follow the instructions that appear in the terminal, as shown below. First, enter the book's ISBN (International Standard Book Number), title, and author.
+
+<img width="258" height="285" alt="imagen" src="https://github.com/user-attachments/assets/d0916eb7-e5fd-410b-95c8-60d185f1d32a" /> <img width="250" height="287" alt="imagen" src="https://github.com/user-attachments/assets/bf6509fd-e469-4dec-865d-77bc0e1c58b4" /> <img width="389" height="284" alt="imagen" src="https://github.com/user-attachments/assets/4b1d3849-5a1a-401f-8c3a-0f085c793957" />
+
 
 Example 2: Registering a Member
 
