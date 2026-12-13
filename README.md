@@ -147,7 +147,7 @@ member.py: Defines the member class and manages member information and active lo
 
 loan.py: Defines the loan class and manages borrowing transactions, return, date, and loan durations
 
-library_data.json: Stores application data in a JSON format, this file is generated automatically when data is saved.
+library_data.json: Stores application data in a JSON format, this file is generated automatically when data is saved. There is one JSON file in the repository to make the examples.
 
 The project follows a modular programming approach, separating the responsibilities of each class and file. This makes the application easier to maintain, understand, test, and extend.
 
