@@ -42,6 +42,7 @@ Example usage
 Example 1: Adding a Book
 
 Select option 1 and follow the instructions that appear in the terminal, as shown below. First, enter the book's ISBN (International Standard Book Number), title, and author.
+
 <img width="250" height="277" alt="Captura de pantalla 2026-12-13 200038" src="https://github.com/user-attachments/assets/fc91635a-ce25-49db-b93c-098d760f0a03" /> <img width="262" height="300" alt="Captura de pantalla 2026-12-13 200104" src="https://github.com/user-attachments/assets/d665c4ad-0864-4633-8e82-f1d799f70ee7" /> <img width="470" height="343" alt="Captura de pantalla 2026-12-13 200303" src="https://github.com/user-attachments/assets/d0d6a8bd-3ddd-4545-9017-f8791eafba1e" />
 
 
